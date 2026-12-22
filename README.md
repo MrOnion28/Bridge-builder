@@ -13,7 +13,7 @@ Left-click on a joint: Create a beam from the selected joint to the cilcked join
 
 Right-click on a joint: Make the clicked joint the selected joint
 
-[https://reliable-dango-ee3ef6.netlify.app](Play demo here)
+[Play demo here](https://reliable-dango-ee3ef6.netlify.app)
 
 <img width="944" height="493" alt="image" src="https://github.com/user-attachments/assets/7742684d-287f-4624-9483-a3710166c1bb" />
 
