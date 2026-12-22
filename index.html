@@ -1,0 +1,21 @@
+<head>
+    <meta charset="UTF-8">
+    <title>Bridge Builder</title>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.js"></script>
+</head>
+<body>
+  <p>This is a bridge builder! Try to get the car to the other side while spending the least amount of money!</p>
+  <p>Controls: Gold joint is the selected joint</p>
+  <p>Left-click on empty space: Create a joint on the clicked spot and make a beam from the selected joint to the new joint</p>
+  <p>Left-click on a joint: Create a beam from the selected joint to the cilcked joint</p>
+  <p>Right-click on a joint: Make the clicked joint the selected joint</p>
+  <button onclick = "clearBridge()" id = "clear">Clear: Remove all beams and joints</button>
+  <button onclick = "reset()" id = "reset">Reset: Reset car and bridge</button>
+  <button onclick = "changeMode()">Change Mode: Change mode from "build" to "sim" or vice versa</button>
+  <button onclick = "start()" id = "start">Start: Start the simulation and let the car drive</button>
+  <div id = "info"></div>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js"></script>
+</body>
+</html>
